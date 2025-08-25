@@ -4,6 +4,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HeadFirstDesignPatterns", "
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimUDuck", "Strategy\SimUDuck\SimUDuck.csproj", "{C188401C-4599-4A1B-80D3-6DB2CA64FE43}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Weather", "Observer\Weather\Weather.csproj", "{73D9256D-0374-4EA0-BDC9-9B956D10286A}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -18,5 +20,9 @@ Global
 		{C188401C-4599-4A1B-80D3-6DB2CA64FE43}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{C188401C-4599-4A1B-80D3-6DB2CA64FE43}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{C188401C-4599-4A1B-80D3-6DB2CA64FE43}.Release|Any CPU.Build.0 = Release|Any CPU
+		{73D9256D-0374-4EA0-BDC9-9B956D10286A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{73D9256D-0374-4EA0-BDC9-9B956D10286A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{73D9256D-0374-4EA0-BDC9-9B956D10286A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{73D9256D-0374-4EA0-BDC9-9B956D10286A}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
