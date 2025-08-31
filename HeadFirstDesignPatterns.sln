@@ -10,6 +10,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WeatherWithBuiltIn", "Obser
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StarbuzzCoffee", "Decorator\StarbuzzCoffee\StarbuzzCoffee.csproj", "{868C3D21-63E8-4E3A-8EB6-8F924C1B344A}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PizzaTestDrive", "Factory\PizzaTestDrive\PizzaTestDrive.csproj", "{D292B45C-9C60-491E-B847-7937BB188EDE}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -36,5 +38,9 @@ Global
 		{868C3D21-63E8-4E3A-8EB6-8F924C1B344A}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{868C3D21-63E8-4E3A-8EB6-8F924C1B344A}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{868C3D21-63E8-4E3A-8EB6-8F924C1B344A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D292B45C-9C60-491E-B847-7937BB188EDE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D292B45C-9C60-491E-B847-7937BB188EDE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D292B45C-9C60-491E-B847-7937BB188EDE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D292B45C-9C60-491E-B847-7937BB188EDE}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
