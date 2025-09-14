@@ -14,6 +14,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Chocoholic", "Singleton\Cho
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleRemote", "Command\SimpleRemote\SimpleRemote.csproj", "{7E3A43D5-5B88-46B0-A5DC-228AAEC1B76F}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DuckAndTurkey", "Adapter\DuckAndTurkey\DuckAndTurkey.csproj", "{0A946A4D-4689-4AC7-9EB4-5B784EB63E19}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -48,5 +50,9 @@ Global
 		{7E3A43D5-5B88-46B0-A5DC-228AAEC1B76F}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{7E3A43D5-5B88-46B0-A5DC-228AAEC1B76F}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{7E3A43D5-5B88-46B0-A5DC-228AAEC1B76F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0A946A4D-4689-4AC7-9EB4-5B784EB63E19}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0A946A4D-4689-4AC7-9EB4-5B784EB63E19}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0A946A4D-4689-4AC7-9EB4-5B784EB63E19}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0A946A4D-4689-4AC7-9EB4-5B784EB63E19}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
