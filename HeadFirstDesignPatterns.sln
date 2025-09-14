@@ -18,6 +18,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DuckAndTurkey", "Adapter\Du
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HomeTheater", "Facade\HomeTheater\HomeTheater.csproj", "{4875142C-E3DE-40C0-9DE1-FE3591475962}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StarbuzzBeverage", "Template\StarbuzzBeverage\StarbuzzBeverage.csproj", "{1F0AFC72-C35A-4C19-9894-B78BD66280E2}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -60,5 +62,9 @@ Global
 		{4875142C-E3DE-40C0-9DE1-FE3591475962}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{4875142C-E3DE-40C0-9DE1-FE3591475962}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{4875142C-E3DE-40C0-9DE1-FE3591475962}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1F0AFC72-C35A-4C19-9894-B78BD66280E2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F0AFC72-C35A-4C19-9894-B78BD66280E2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1F0AFC72-C35A-4C19-9894-B78BD66280E2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1F0AFC72-C35A-4C19-9894-B78BD66280E2}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
